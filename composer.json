@@ -74,7 +74,7 @@
             "php-http/discovery": true
         },
         "platform": {
-            "php": "8.2.35"
+            "php": "8.4.16"
         }
     },
     "minimum-stability": "stable",
